@@ -1,0 +1,36 @@
+{
+  "projectVersion": 2,
+  "files": [
+    "app-release.apk"
+  ],
+  "treeExpansionsV2": [
+    "c:com.example.activecalldetection.application"
+  ],
+  "codeData": {
+    "comments": [],
+    "renames": []
+  },
+  "openTabs": [
+    {
+      "type": "class",
+      "tabPath": "com.example.activecalldetection.application",
+      "subPath": "smali",
+      "caret": 0,
+      "view": {
+        "x": 0,
+        "y": 0
+      },
+      "active": true,
+      "pinned": false,
+      "bookmarked": false,
+      "hidden": false,
+      "previewTab": false
+    }
+  ],
+  "cacheDir": "C:\\Users\\harshbugsmirror\\AppData\\Local\\skylot\\jadx\\cache\\projects\\app-release-3f0ac188d9b667f01994fd9b1baf9597",
+  "enableLiveReload": false,
+  "searchHistory": [],
+  "searchResourcesFilter": "$TEXT",
+  "searchResourcesSizeLimit": 0,
+  "pluginOptions": {}
+}
